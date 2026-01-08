@@ -1,1 +1,0 @@
-# doronism.com-temple
